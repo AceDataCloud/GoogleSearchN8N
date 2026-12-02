@@ -17,7 +17,7 @@ n8n Cloud exposes community nodes through the node picker only after n8n verifie
 Sign in to Applications and copy the API key from the General Application card.
 
 1. Sign in to [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=googlesearchn8n_readme_api_key).
-2. Open **General application**. Copy its API key, or choose **Manage Keys → Create** to issue a separate key for n8n.
+2. Find **General application**. If no key is shown on the card, select **Create API Key** first. Then copy its API key, or choose **Manage Keys → Create** to issue a separate key for n8n.
 3. If you enable **Allowed APIs**, include `/serp/google`. Check Google Search access, your current price, and the available balance before running the workflow.
 
 ![Copy an existing Ace Data Cloud key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/GPTImageDify/87dd8342fe7cfbe7a1614652147c535dddc7bd68/_assets/tutorial/get-api-key-en.png)
