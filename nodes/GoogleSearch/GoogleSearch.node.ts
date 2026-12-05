@@ -130,7 +130,7 @@ export class GoogleSearch implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'Google Search',
     name: 'googleSearch',
-    icon: { light: 'file:icon.svg', dark: 'file:icon.dark.svg' },
+    icon: { light: 'file:icon.png', dark: 'file:icon.dark.png' },
     group: ['transform'],
     version: 1,
     subtitle: '={{$parameter["type"]}}',
