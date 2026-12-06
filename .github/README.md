@@ -26,8 +26,6 @@ Sign in to Applications and copy the API key from the General Application card.
 
 For a separate key, choose a name and expiration in **Manage Keys → Create**, then copy the new token.
 
-![Create a separate Ace Data Cloud key](https://raw.githubusercontent.com/AceDataCloud/GPTImageDify/87dd8342fe7cfbe7a1614652147c535dddc7bd68/_assets/tutorial/create-api-key-en.png)
-
 Copy only the token. Do not paste `Bearer `, quotation marks, or a platform management token. Keep the token out of prompts and workflow exports.
 
 ## 3. Save the credential in n8n
